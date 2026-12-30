@@ -34,4 +34,10 @@ python main.py
 
 Mesaj yer tutucuları: `{guild.name}`, `{guild.count}`, `{user.mention}`, `{channel}`, `{welcome_emoji}`, `{staff_emoji}`, `{customize_emoji}`.
 
-Emoji ID'lerini `.env` içindeki `WELCOME_EMOJI_ID`, `STAFF_EMOJI_ID` ve `CUSTOMIZE_EMOJI_ID` alanlarına ekleyin. Emoji botun sunucuda erişebildiği emojilerden değilse standart emoji kullanılır.
+Emoji eşleşmeleri:
+
+- Yıldız emoji (`starbld`, ID: `1587788605844361299`) → `WELCOME_EMOJI_ID`
+- Çizgi emoji (`linebld`, ID: `158778769116855347`) → `STAFF_EMOJI_ID`
+- Görünmez emoji (`invsbld`, ID: `1587787788864979085`) → `CUSTOMIZE_EMOJI_ID`
+
+ID'ler `.env.example` dosyasına hazır eklenmiştir. Emoji botun sunucuda erişebildiği emojilerden değilse standart emoji kullanılır.
