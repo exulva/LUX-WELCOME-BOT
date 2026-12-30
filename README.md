@@ -25,6 +25,22 @@ python main.py
 
 İlk komutların hemen görünmesi için `.env` içine `TEST_GUILD_ID` ekleyin. Boş bırakılırsa komutlar global olarak senkronize edilir ve Discord'da görünmeleri biraz zaman alabilir.
 
+## Docker ile çalıştırma
+
+Sunucuda Docker ve Docker Compose kurulu olmalıdır. Depoyu klonlayıp `.env` oluşturun ve `DISCORD_TOKEN` değerini güvenli şekilde girin:
+
+```bash
+cp .env.example .env
+docker compose up -d --build
+docker compose logs -f
+```
+
+Bot durdurulup yeniden başlatılsa da SQLite verisi `./data` klasöründe kalır. `.env` dosyasını depoya göndermeyin.
+
+## Ücretsiz VM seçeneği
+
+Oracle Cloud Free Tier uygun hesaplarda ücretsiz VM kaynağı sunabilir; bölge/kaynak uygunluğu, hesap doğrulaması ve sağlayıcı koşulları değişebilir. Ücretsiz kaynakların bulunmasını veya kesintisiz çalışmayı garanti edemeyiz. Bir VM kurduktan sonra Docker kurup yukarıdaki Docker adımlarını uygulayın. Özel GitHub deposunu sunucuya klonlarken GitHub hesabınızı güvenli yöntemle doğrulayın; erişim tokenini komut satırına veya sohbete yazmayın.
+
 ## Komutlar
 
 - `/hosgeldin kanal`: gönderim kanalını ayarlar.
